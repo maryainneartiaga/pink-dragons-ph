@@ -590,6 +590,24 @@
 
 /* ——— Members ——— */
 
+.member-section {
+  margin-top: clamp(2rem, 5vw, 3rem);
+}
+
+.member-section + .member-section {
+  margin-top: clamp(3rem, 7vw, 4.5rem);
+  padding-top: clamp(2.5rem, 5vw, 3.5rem);
+  border-top: 1px solid rgb(247 0 88 / 0.15);
+}
+
+.member-section-header {
+  margin-bottom: clamp(1.5rem, 3.5vw, 2.25rem);
+}
+
+.member-section-header h2 {
+  font-size: clamp(1.75rem, 4vw, 2.35rem);
+}
+
 .member-grid {
   width: 100%;
   display: grid;
@@ -631,10 +649,12 @@
   gap: 0.2rem;
 }
 
-.member-card-meta h2 {
+.member-card-meta h2,
+.member-card-meta h3 {
   font-size: clamp(0.98rem, 1.8vw, 1.1rem);
   line-height: 1.2;
   color: var(--ink);
+  margin: 0;
 }
 
 .member-role {

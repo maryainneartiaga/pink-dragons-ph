@@ -1,4 +1,38 @@
-import { members } from '../data/members'
+import { incorporators, members } from '../data/members'
+import type { Member } from '../data/members'
+
+function MemberGrid({
+  people,
+  delayOffset = 0,
+}: {
+  people: Member[]
+  delayOffset?: number
+}) {
+  return (
+    <ul className="member-grid">
+      {people.map((member, index) => (
+        <li
+          key={member.id}
+          className="member-card"
+          style={{ animationDelay: `${(delayOffset + index) * 40}ms` }}
+        >
+          <div className="member-photo-wrap">
+            <img
+              className="member-card-image"
+              src={member.image}
+              alt=""
+              loading="lazy"
+            />
+          </div>
+          <div className="member-card-meta">
+            <h3>{member.name}</h3>
+            <p className="member-role">{member.role}</p>
+          </div>
+        </li>
+      ))}
+    </ul>
+  )
+}
 
 export function Members() {
   return (
@@ -12,28 +46,21 @@ export function Members() {
         </p>
       </header>
 
-      <ul className="member-grid">
-        {members.map((member, index) => (
-          <li
-            key={member.id}
-            className="member-card"
-            style={{ animationDelay: `${index * 40}ms` }}
-          >
-            <div className="member-photo-wrap">
-              <img
-                className="member-card-image"
-                src={member.image}
-                alt=""
-                loading="lazy"
-              />
-            </div>
-            <div className="member-card-meta">
-              <h2>{member.name}</h2>
-              <p className="member-role">{member.role}</p>
-            </div>
-          </li>
-        ))}
-      </ul>
+      <section className="member-section" aria-labelledby="incorporators-heading">
+        <div className="member-section-header">
+          <p className="eyebrow">Founding crew</p>
+          <h2 id="incorporators-heading">Incorporators</h2>
+        </div>
+        <MemberGrid people={incorporators} />
+      </section>
+
+      <section className="member-section" aria-labelledby="members-heading">
+        <div className="member-section-header">
+          <p className="eyebrow">On the water</p>
+          <h2 id="members-heading">Members</h2>
+        </div>
+        <MemberGrid people={members} delayOffset={incorporators.length} />
+      </section>
     </div>
   )
 }

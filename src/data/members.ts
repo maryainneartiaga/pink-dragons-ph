@@ -5,7 +5,17 @@ export type Member = {
   image: string
 }
 
-export const members: Member[] = [
+const incorporatorIds = [
+  'sharon-rodriguez',
+  'sarah-canizar',
+  'ma-liberty-ranoa',
+  'maria-augusta-amaquin',
+  'gerrica-gonzalez',
+  'christian-ian-sy',
+  'isabel-egdamin',
+] as const
+
+const allMembers: Member[] = [
   {
     id: 'christian-ian-sy',
     name: 'Christian Ian Sy',
@@ -157,3 +167,23 @@ export const members: Member[] = [
     image: '/images/members/jennifer-van-zweden.png',
   },
 ]
+
+const byId = Object.fromEntries(allMembers.map((m) => [m.id, m])) as Record<
+  string,
+  Member
+>
+
+const incorporatorIdSet = new Set<string>(incorporatorIds)
+
+function lastName(name: string) {
+  const parts = name.trim().split(/\s+/)
+  return parts[parts.length - 1]
+}
+
+export const incorporators: Member[] = incorporatorIds
+  .map((id) => byId[id])
+  .sort((a, b) => lastName(a.name).localeCompare(lastName(b.name), 'en', { sensitivity: 'base' }))
+
+export const members: Member[] = allMembers.filter(
+  (member) => !incorporatorIdSet.has(member.id),
+)
