@@ -13,6 +13,12 @@ const incorporatorIds = [
   'gerrica-gonzalez',
   'christian-ian-sy',
   'isabel-egdamin',
+  'lucrecia-valiente',
+  'mary-ann-bojos',
+  'nora-rosete',
+  'brenda-portugalisa',
+  'rona-noguera',
+  'lilibeth-dela-pena-beck',
 ] as const
 
 const allMembers: Member[] = [
@@ -166,6 +172,84 @@ const allMembers: Member[] = [
     role: 'Paddler',
     image: '/images/members/jennifer-van-zweden.png',
   },
+  {
+    id: 'lucrecia-valiente',
+    name: 'Lucrecia Valiente',
+    role: 'Paddler',
+    image: '/images/members/lucrecia-valiente.png',
+  },
+  {
+    id: 'mary-ann-bojos',
+    name: 'Mary Ann Bojos',
+    role: 'Paddler',
+    image: '/images/members/mary-ann-bojos.png',
+  },
+  {
+    id: 'nora-rosete',
+    name: 'Nora Rosete Harper',
+    role: 'Paddler',
+    image: '/images/members/nora-rosete-harper.png',
+  },
+  {
+    id: 'brenda-portugalisa',
+    name: 'Brenda Portugalisa',
+    role: 'Paddler',
+    image: '/images/members/brenda-portugalisa.png',
+  },
+  {
+    id: 'rona-noguera',
+    name: 'Rona Noguera',
+    role: 'Paddler',
+    image: '/images/members/rona-noguera.png',
+  },
+  {
+    id: 'lilibeth-dela-pena-beck',
+    name: 'Lilibeth Dela Peña Beck',
+    role: 'Paddler',
+    image: '/images/members/lilibeth-dela-pena-beck.png',
+  },
+  {
+    id: 'cheryl-lee',
+    name: 'Cheryl Lee',
+    role: 'Paddler',
+    image: '/images/members/cheryl-lee.png',
+  },
+  {
+    id: 'hanna-remonte',
+    name: 'Hanna Remonte',
+    role: 'Paddler',
+    image: '/images/members/hanna-remonte.png',
+  },
+  {
+    id: 'anaia-benice-palang',
+    name: 'Anaia Benice Palang',
+    role: 'Paddler',
+    image: '/images/members/anaia-benice-palang.png',
+  },
+  {
+    id: 'mark-leonis-ranoa',
+    name: 'Mark Leonis Rañoa',
+    role: 'Paddler',
+    image: '/images/members/mark-leonis-ranoa.png',
+  },
+  {
+    id: 'nino-jan-kristoffer-ranoa',
+    name: 'Nino Jan Kristoffer Rañoa',
+    role: 'Paddler',
+    image: '/images/members/nino-jan-kristoffer-ranoa.png',
+  },
+  {
+    id: 'maricel-cortes',
+    name: 'Maricel Cortes',
+    role: 'Paddler',
+    image: '/images/members/maricel-cortes.png',
+  },
+  {
+    id: 'yuan-abellanosa',
+    name: 'Yuan Andrea Abellanosa',
+    role: 'Paddler',
+    image: '/images/members/yuan-abellanosa.png',
+  },
 ]
 
 const byId = Object.fromEntries(allMembers.map((m) => [m.id, m])) as Record<
@@ -184,6 +268,6 @@ export const incorporators: Member[] = incorporatorIds
   .map((id) => byId[id])
   .sort((a, b) => lastName(a.name).localeCompare(lastName(b.name), 'en', { sensitivity: 'base' }))
 
-export const members: Member[] = allMembers.filter(
-  (member) => !incorporatorIdSet.has(member.id),
-)
+export const members: Member[] = allMembers
+  .filter((member) => !incorporatorIdSet.has(member.id))
+  .sort((a, b) => lastName(a.name).localeCompare(lastName(b.name), 'en', { sensitivity: 'base' }))
