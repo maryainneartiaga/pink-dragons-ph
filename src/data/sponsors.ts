@@ -1,11 +1,33 @@
-export const partnerSponsors = [
-  'Filipino Dragons Singapore',
-  'Gaelic Dragons',
-  'Pink Paddlers Singapore',
-  'Universidad de Zamboanga',
-  'CGY Oro Dragons',
-  'Bugsay Mindanao — Thousand Paddles',
-] as const
+export type PartnerSponsor = {
+  name: string
+  logo?: string
+}
+
+export const partnerSponsors: PartnerSponsor[] = [
+  {
+    name: 'Filipino Dragons Singapore',
+    logo: '/images/sponsors/filipino-dragons-singapore.png',
+  },
+  {
+    name: 'Gaelic Dragons',
+    logo: '/images/sponsors/gaelic-dragons.png',
+  },
+  {
+    name: 'Pink Paddlers Singapore',
+    logo: '/images/sponsors/pink-paddlers-singapore.png',
+  },
+  {
+    name: 'Universidad de Zamboanga',
+    logo: '/images/sponsors/universidad-de-zamboanga.png',
+  },
+  {
+    name: 'CGY Oro Dragons',
+    logo: '/images/sponsors/cgy-oro-dragons.png',
+  },
+  {
+    name: 'Bugsay Mindanao — Thousand Paddles',
+  },
+]
 
 export const donorSponsors = [
   'Lucrecia Vallente',

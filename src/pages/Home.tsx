@@ -1,10 +1,14 @@
 import { Link } from 'react-router-dom'
+import { StoryAchievements } from '../components/StoryAchievements'
+import { merchItems } from '../data/merch'
 import { newsArticles } from '../data/news'
 import { donorSponsors, partnerSponsors } from '../data/sponsors'
 
 const latestNews = [...newsArticles]
   .sort((a, b) => b.date.localeCompare(a.date))
   .slice(0, 3)
+
+const merchTeasers = merchItems.slice(0, 3)
 
 export function Home() {
   return (
@@ -49,34 +53,24 @@ export function Home() {
       <section className="section story">
         <div className="section-inner story-grid">
           <div className="story-copy">
-            <p className="eyebrow">Our mission</p>
-            <h2>Empowered by the water.</h2>
+            <p className="eyebrow">Our story</p>
+            <h2>The story behind the team.</h2>
             <p>
-              Our mission is to empower breast cancer survivors through the
-              transformative power of dragon boat racing — to reclaim their
-              strength, build lasting connections, and inspire others.
+              Pink Dragons Philippines Dragon Boat Team, Inc. was created in
+              Cebu City as a space where breast cancer survivors could rebuild
+              strength, confidence, and community through dragon boat racing.
             </p>
             <p>
-              Pink Dragons Philippines Dragon Boat Team, Inc. began in 2025 as
-              an amateur sports team in Cebu City. On the water we are one crew:
-              left and right, front and back, moving as a single breath. Off the
-              water we are friends, mentors, and living proof that life after
-              diagnosis can be fierce, joyful, and loud.
+              What began as shared healing became one crew moving in rhythm. Our
+              full story, vision, mission, and values now live on a dedicated
+              page.
             </p>
+            <Link className="text-link" to="/about">
+              Read our story →
+            </Link>
           </div>
           <aside className="story-aside" aria-label="Team facts">
-            <div className="fact">
-              <span className="fact-value">2025</span>
-              <span className="fact-label">Founded</span>
-            </div>
-            <div className="fact">
-              <span className="fact-value">Cebu</span>
-              <span className="fact-label">Home waters</span>
-            </div>
-            <div className="fact">
-              <span className="fact-value">One</span>
-              <span className="fact-label">Crew, one heartbeat</span>
-            </div>
+            <StoryAchievements vertical />
           </aside>
         </div>
       </section>
@@ -132,9 +126,23 @@ export function Home() {
           <div className="sponsors-groups">
             <div className="sponsors-group">
               <h3>Partners</h3>
-              <ul className="sponsors-list">
-                {partnerSponsors.map((name) => (
-                  <li key={name}>{name}</li>
+              <ul className="sponsors-logos">
+                {partnerSponsors.map((partner) => (
+                  <li key={partner.name}>
+                    {partner.logo ? (
+                      <img
+                        className="sponsors-logo"
+                        src={partner.logo}
+                        alt=""
+                      />
+                    ) : (
+                      <span
+                        className="sponsors-logo sponsors-logo-placeholder"
+                        aria-hidden="true"
+                      />
+                    )}
+                    <span className="sponsors-logo-name">{partner.name}</span>
+                  </li>
                 ))}
               </ul>
             </div>
@@ -177,10 +185,18 @@ export function Home() {
             {latestNews.map((article) => (
               <li key={article.id}>
                 <Link className="news-teaser-link" to={`/news/${article.slug}`}>
-                  <span>
-                    {article.category} · {article.dateLabel}
+                  <img
+                    className="news-teaser-thumb"
+                    src={article.image}
+                    alt=""
+                    loading="lazy"
+                  />
+                  <span className="news-teaser-copy">
+                    <span>
+                      {article.category} · {article.dateLabel}
+                    </span>
+                    <strong>{article.title}</strong>
                   </span>
-                  <strong>{article.title}</strong>
                 </Link>
               </li>
             ))}
@@ -198,6 +214,19 @@ export function Home() {
             Merch keeps our practices going and our story visible — from Cebu’s
             docks to daily life.
           </p>
+          <ul className="merch-teaser-list">
+            {merchTeasers.map((item) => (
+              <li key={item.id}>
+                <Link className="merch-teaser-link" to="/merch">
+                  <span className="merch-teaser-visual">
+                    <img src={item.image} alt="" loading="lazy" />
+                  </span>
+                  <span className="merch-teaser-name">{item.name}</span>
+                  <span className="merch-teaser-price">{item.price}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
           <Link className="btn btn-primary" to="/merch">
             Browse merch
           </Link>

@@ -171,7 +171,7 @@ const allMembers: Member[] = [
   },
   {
     id: 'lucrecia-valiente',
-    name: 'Lucrecia Valiente',
+    name: 'Lucrecia Bungola McIntyre',
     role: 'Paddler',
     image: '/images/members/lucrecia-valiente.png',
   },

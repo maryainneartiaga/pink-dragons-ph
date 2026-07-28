@@ -9,6 +9,7 @@ export type NewsArticle = {
   dateLabel: string
   excerpt: string
   body: string[]
+  image: string
   location?: string
 }
 
@@ -21,6 +22,7 @@ export const newsArticles: NewsArticle[] = [
     date: '2026-08-09',
     dateLabel: 'Aug 9, 2026',
     location: 'Cebu City waters',
+    image: '/images/hero/03.png',
     excerpt:
       'Join us on the dock for a welcoming practice morning — paddling basics, stretch circle, and stories from the crew.',
     body: [
@@ -37,6 +39,7 @@ export const newsArticles: NewsArticle[] = [
     date: '2026-09-20',
     dateLabel: 'Sep 20–21, 2026',
     location: 'Central Visayas',
+    image: '/images/hero/boat-action.jpg',
     excerpt:
       'Our amateur crew is training for a two-day regional dragon boat meet — racing for strength, sisterhood, and awareness.',
     body: [
@@ -53,6 +56,7 @@ export const newsArticles: NewsArticle[] = [
     date: '2026-10-11',
     dateLabel: 'Oct 11, 2026',
     location: 'Cebu City',
+    image: '/images/hero/05.png',
     excerpt:
       'For Breast Cancer Awareness Month, we’re hosting a community paddle, survivor stories, and a pink merch booth.',
     body: [
@@ -68,6 +72,7 @@ export const newsArticles: NewsArticle[] = [
     category: 'News',
     date: '2026-07-15',
     dateLabel: 'Jul 15, 2026',
+    image: '/images/hero/01.png',
     excerpt:
       'New faces joined the boat this season — survivors and allies learning the drum, the stroke, and the sisterhood.',
     body: [
@@ -84,6 +89,7 @@ export const newsArticles: NewsArticle[] = [
     date: '2025-11-02',
     dateLabel: 'Nov 2, 2025',
     location: 'Hualien, Taiwan',
+    image: '/images/hero/07.png',
     excerpt:
       'Crew members who raced internationally share what the journey taught them about courage, gratitude, and Filipino spirit.',
     body: [
@@ -99,6 +105,7 @@ export const newsArticles: NewsArticle[] = [
     category: 'News',
     date: '2026-05-10',
     dateLabel: 'May 10, 2026',
+    image: '/images/hero/02.png',
     excerpt:
       'Team Captain Ma. Liberty Rañoa invites more breast cancer survivors to join the crew this Mother’s Day season.',
     body: [
