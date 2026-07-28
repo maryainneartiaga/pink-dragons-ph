@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { newsArticles } from '../data/news'
+import { donorSponsors, partnerSponsors } from '../data/sponsors'
 
 const latestNews = [...newsArticles]
   .sort((a, b) => b.date.localeCompare(a.date))
@@ -12,7 +13,7 @@ export function Home() {
         <div className="hero-media" aria-hidden="true">
           <img
             className="hero-image"
-            src="/images/hero/09.png"
+            src="/images/hero/main-photo.jpg"
             alt=""
           />
           <div className="hero-wash" />
@@ -113,6 +114,36 @@ export function Home() {
               </p>
             </li>
           </ol>
+        </div>
+      </section>
+
+      <section className="section sponsors" aria-label="Boat sponsors">
+        <div className="section-inner sponsors-inner">
+          <p className="eyebrow">With gratitude</p>
+          <h2>Thanks to our boat sponsors</h2>
+          <p className="sponsors-lede">
+            Boat donors, sponsors, and partners who help keep Pink Dragons on
+            the water.
+          </p>
+
+          <div className="sponsors-groups">
+            <div className="sponsors-group">
+              <h3>Partners</h3>
+              <ul className="sponsors-list">
+                {partnerSponsors.map((name) => (
+                  <li key={name}>{name}</li>
+                ))}
+              </ul>
+            </div>
+            <div className="sponsors-group">
+              <h3>Donors & sponsors</h3>
+              <ul className="sponsors-list">
+                {donorSponsors.map((name) => (
+                  <li key={name}>{name}</li>
+                ))}
+              </ul>
+            </div>
+          </div>
         </div>
       </section>
 

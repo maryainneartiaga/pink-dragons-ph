@@ -250,6 +250,18 @@ const allMembers: Member[] = [
     role: 'Paddler',
     image: '/images/members/yuan-abellanosa.png',
   },
+  {
+    id: 'denise-june-rodriguez',
+    name: 'Denise June Rodriguez',
+    role: 'Paddler',
+    image: '/images/members/denise-june-rodriguez.png',
+  },
+  {
+    id: 'gedi-marie-gonzales',
+    name: 'Gedi Marie Gonzales',
+    role: 'Paddler',
+    image: '/images/members/gedi-marie-gonzales.png',
+  },
 ]
 
 const byId = Object.fromEntries(allMembers.map((m) => [m.id, m])) as Record<
