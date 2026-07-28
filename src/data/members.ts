@@ -16,9 +16,6 @@ const incorporatorIds = [
   'lucrecia-valiente',
   'mary-ann-bojos',
   'nora-rosete',
-  'brenda-portugalisa',
-  'rona-noguera',
-  'lilibeth-dela-pena-beck',
 ] as const
 
 const allMembers: Member[] = [

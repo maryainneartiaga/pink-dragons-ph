@@ -290,8 +290,21 @@
   filter: drop-shadow(0 8px 22px rgb(0 0 0 / 0.4));
 }
 
+.hero-org {
+  margin: 0.65rem 0 0;
+  max-width: 30ch;
+  font-family: var(--font-accent);
+  font-size: clamp(0.68rem, 1.4vw, 0.78rem);
+  font-weight: bold;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  line-height: 1.45;
+  color: rgb(255 255 255 / 0.88);
+  text-shadow: 0 1px 12px rgb(0 0 0 / 0.35);
+}
+
 .hero-headline {
-  margin: 0.5rem 0 0;
+  margin: 0.7rem 0 0;
   max-width: 28ch;
   font-family: var(--font-display);
   font-size: clamp(1.2rem, 2.6vw, 1.65rem);
@@ -1135,7 +1148,8 @@
   }
 
   .hero-headline,
-  .hero-lede {
+  .hero-lede,
+  .hero-org {
     margin-left: auto;
     margin-right: auto;
   }

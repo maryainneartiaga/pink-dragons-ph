@@ -25,14 +25,17 @@ export function Home() {
             src="/images/logo.png"
             alt="Pink Dragons Philippines Est. 2025"
           />
-          <h1 className="hero-headline animate-rise delay-1">
+          <p className="hero-org animate-rise delay-1">
+            Pink Dragons Philippines Dragon Boat Team, Inc.
+          </p>
+          <h1 className="hero-headline animate-rise delay-2">
             Reclaim strength. Build connection. Inspire.
           </h1>
-          <p className="hero-lede animate-rise delay-2">
+          <p className="hero-lede animate-rise delay-3">
             An amateur dragon boat team of breast cancer survivors in Cebu City,
             paddling together since 2025.
           </p>
-          <div className="hero-actions animate-rise delay-3">
+          <div className="hero-actions animate-rise delay-4">
             <Link className="btn btn-primary" to="/members">
               Meet the team
             </Link>
@@ -54,11 +57,11 @@ export function Home() {
               strength, build lasting connections, and inspire others.
             </p>
             <p>
-              Pink Dragons Philippines began in 2025 as an amateur sports team
-              in Cebu City. On the water we are one crew: left and right, front
-              and back, moving as a single breath. Off the water we are friends,
-              mentors, and living proof that life after diagnosis can be fierce,
-              joyful, and loud.
+              Pink Dragons Philippines Dragon Boat Team, Inc. began in 2025 as
+              an amateur sports team in Cebu City. On the water we are one crew:
+              left and right, front and back, moving as a single breath. Off the
+              water we are friends, mentors, and living proof that life after
+              diagnosis can be fierce, joyful, and loud.
             </p>
           </div>
           <aside className="story-aside" aria-label="Team facts">
