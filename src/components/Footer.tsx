@@ -14,6 +14,7 @@ export function Footer() {
         <Link to="/members">Members</Link>
         <Link to="/merch">Merch</Link>
         <Link to="/news">News</Link>
+        <a href="mailto:admin@pinkdragons.ph">Email</a>
         <a
           href="https://www.facebook.com/profile.php?id=61575777634750"
           target="_blank"

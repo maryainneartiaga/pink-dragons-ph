@@ -286,7 +286,7 @@
 
 .hero-logo {
   display: block;
-  width: min(220px, 48vw);
+  width: min(160px, 36vw);
   height: auto;
   margin: 0;
   filter: drop-shadow(0 8px 22px rgb(0 0 0 / 0.4));
@@ -417,7 +417,8 @@
 
 .story-copy h2,
 .paddle-inner h2,
-.support-inner h2 {
+.support-inner h2,
+.contact-inner h2 {
   font-size: clamp(2rem, 4.5vw, 3.1rem);
   margin-bottom: 1.1rem;
 }
@@ -648,6 +649,66 @@
 
 .support-inner .btn {
   margin-top: 0.75rem;
+}
+
+/* ——— Contact ——— */
+
+.contact {
+  background:
+    radial-gradient(ellipse at bottom center, rgb(247 0 88 / 0.05), transparent 60%),
+    linear-gradient(180deg, var(--white), #fff7fa);
+}
+
+.contact-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+  max-width: 52rem;
+}
+
+.contact-lede {
+  max-width: 42ch;
+  color: var(--text-muted);
+  margin: 0 0 1.25rem;
+  font-size: 1.1rem;
+}
+
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 2rem;
+}
+
+.contact-email,
+.contact-facebook {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 3vw, 1.85rem);
+  font-weight: 700;
+  color: var(--rose);
+  text-decoration: none;
+  letter-spacing: 0.01em;
+  border-bottom: 2px solid rgb(247 0 88 / 0.25);
+  transition:
+    color 0.25s var(--ease),
+    border-color 0.25s var(--ease);
+}
+
+.contact-email-icon,
+.contact-facebook-icon {
+  width: 0.9em;
+  height: 0.9em;
+  flex-shrink: 0;
+}
+
+.contact-email:hover,
+.contact-facebook:hover {
+  color: var(--rose-deep);
+  border-bottom-color: var(--rose);
 }
 
 /* ——— Sponsors ——— */
@@ -1380,6 +1441,7 @@
 
 .footer-links {
   display: flex;
+  flex-wrap: wrap;
   gap: 1.25rem;
 }
 
@@ -1396,6 +1458,61 @@
 .footer-note {
   font-size: 0.88rem;
   color: rgb(255 255 255 / 0.55);
+}
+
+.back-to-top {
+  position: fixed;
+  right: clamp(1rem, 3vw, 1.5rem);
+  bottom: clamp(1rem, 3vw, 1.5rem);
+  z-index: 40;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  min-height: 2.35rem;
+  padding: 0.4rem 0.85rem 0.4rem 0.65rem;
+  border: 1px solid rgb(247 0 88 / 0.18);
+  border-radius: 999px;
+  background: rgb(255 255 255 / 0.72);
+  color: var(--rose);
+  box-shadow: 0 4px 16px rgb(63 63 63 / 0.08);
+  backdrop-filter: blur(8px);
+  cursor: pointer;
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(0.4rem);
+  pointer-events: none;
+  transition:
+    opacity 0.3s var(--ease),
+    visibility 0.3s var(--ease),
+    transform 0.3s var(--ease),
+    background 0.25s var(--ease),
+    border-color 0.25s var(--ease),
+    color 0.25s var(--ease);
+}
+
+.back-to-top.is-visible {
+  opacity: 0.7;
+  visibility: visible;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.back-to-top:hover,
+.back-to-top:focus-visible {
+  opacity: 1;
+  background: var(--white);
+  border-color: rgb(247 0 88 / 0.35);
+  color: var(--rose-deep);
+}
+
+.back-to-top svg {
+  width: 0.95rem;
+  height: 0.95rem;
 }
 
 /* ——— News ——— */
@@ -1765,7 +1882,7 @@
   }
 
   .hero-logo {
-    width: min(200px, 52vw);
+    width: min(140px, 40vw);
   }
 
   .hero-image {
@@ -1815,5 +1932,9 @@
 
   .hero-image {
     transform: scale(1.08) translateY(2%);
+  }
+
+  .back-to-top {
+    transition: none;
   }
 }

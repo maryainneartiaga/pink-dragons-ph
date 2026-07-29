@@ -33,10 +33,10 @@ export function Home() {
             Pink Dragons Philippines Dragon Boat Team, Inc.
           </p>
           <h1 className="hero-headline animate-rise delay-2">
-            Reclaim strength. Build connection. Inspire.
+            Empowering Breast Cancer Survivors Through Dragon Boat
           </h1>
           <p className="hero-lede animate-rise delay-3">
-            An amateur dragon boat team of breast cancer survivors in Cebu City,
+            An amateur dragon boat team of breast cancer survivors and supporters in Cebu City,
             paddling together since 2025.
           </p>
           <div className="hero-actions animate-rise delay-4">
@@ -230,6 +230,61 @@ export function Home() {
           <Link className="btn btn-primary" to="/merch">
             Browse merch
           </Link>
+        </div>
+      </section>
+
+      <section className="section contact" aria-labelledby="contact-heading">
+        <div className="section-inner contact-inner">
+          <p className="eyebrow">Contact us</p>
+          <h2 id="contact-heading">Get in touch.</h2>
+          <p className="contact-lede">
+            Questions about joining, partnering, or supporting the team? Email
+            us or reach out on Facebook — we&apos;d love to hear from you.
+          </p>
+          <div className="contact-actions">
+            <a className="contact-email" href="mailto:admin@pinkdragons.ph">
+              <svg
+                className="contact-email-icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+              >
+                <rect
+                  x="3"
+                  y="5"
+                  width="18"
+                  height="14"
+                  rx="2"
+                  stroke="currentColor"
+                  strokeWidth="1.75"
+                />
+                <path
+                  d="M4 7.5 12 13l8-5.5"
+                  stroke="currentColor"
+                  strokeWidth="1.75"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+              admin@pinkdragons.ph
+            </a>
+            <a
+              className="contact-facebook"
+              href="https://www.facebook.com/profile.php?id=61575777634750"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <svg
+                className="contact-facebook-icon"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path d="M14 13.5h2.5l.5-3H14v-1.5c0-.9.2-1.5 1.5-1.5H17V5.1C16.6 5 15.7 5 14.8 5 12.7 5 11.2 6.3 11.2 8.7V10.5H9v3h2.2V19h2.8v-5.5z" />
+              </svg>
+              Reach us on Facebook
+            </a>
+          </div>
         </div>
       </section>
     </>
