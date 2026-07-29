@@ -36,7 +36,7 @@ export function Home() {
             Empowering Breast Cancer Survivors Through Dragon Boat
           </h1>
           <p className="hero-lede animate-rise delay-3">
-            An amateur dragon boat team of breast cancer survivors and supporters in Cebu City,
+            An amateur dragon boat team of breast cancer survivors and supporters in Cebu Philippines,
             paddling together since 2025.
           </p>
           <div className="hero-actions animate-rise delay-4">
@@ -57,7 +57,7 @@ export function Home() {
             <h2>The story behind the team.</h2>
             <p>
               Pink Dragons Philippines Dragon Boat Team, Inc. was created in
-              Cebu City as a space where breast cancer survivors could rebuild
+              Cebu Philippines as a space where breast cancer survivors could rebuild
               strength, confidence, and community through dragon boat racing.
             </p>
             <p>

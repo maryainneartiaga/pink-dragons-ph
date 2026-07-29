@@ -271,7 +271,7 @@ const allMembers: Member[] = [
   },
   {
     id: 'gedi-marie-gonzales',
-    name: 'Gedi Marie Gonzales',
+    name: 'Gedi Marie Gonzalez',
     role: 'Paddler',
     image: '/images/members/gedi-marie-gonzales.png',
   },

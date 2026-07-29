@@ -6,7 +6,7 @@ export function Footer() {
       <div className="footer-brand">
         <p className="footer-name">Pink Dragons Philippines</p>
         <p className="footer-tag">
-          Amateur dragon boat team · Breast cancer survivors · Cebu City · Est.
+          Amateur dragon boat team · Breast cancer survivors · Cebu Philippines · Est.
           2025
         </p>
       </div>

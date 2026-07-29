@@ -29,14 +29,14 @@ export const newsArticles: NewsArticle[] = [
     category: 'News',
     date: '2026-07-29',
     dateLabel: 'Jul 29, 2026',
-    location: 'Cebu City',
+    location: 'Cebu Philippines',
     image: '/images/news/recruiting-breast-cancer-survivors.png',
     excerpt:
       'Pink Dragons Philippines is recruiting breast cancer survivors to join our dragon boat family — paddle with us toward strength, hope, and community.',
     body: [
-      'Pink Dragons Philippines is recruiting breast cancer survivors to join our dragon boat team in Cebu City.',
+      'Pink Dragons Philippines is recruiting breast cancer survivors to join our dragon boat team in Cebu Philippines.',
       'Whether you are reclaiming your strength after treatment or looking for a supportive community on the water, you belong here. Together we rise, we paddle, and we win.',
-      'Sea training is Saturdays and Sundays with a 5:30 AM call time at Il Corso, Cebu South Road Properties, Cebu City. Message us to join.',
+      'Sea training is Saturdays and Sundays with a 5:30 AM call time at Il Corso, Cebu South Road Properties, Cebu Philippines. Message us to join.',
       'See the recruitment flyer and full Facebook announcement below.',
     ],
     images: ['/images/news/recruiting-breast-cancer-survivors.png'],
@@ -55,7 +55,7 @@ export const newsArticles: NewsArticle[] = [
     category: 'News',
     date: '2026-06-28',
     dateLabel: 'Jun 28, 2026',
-    location: 'Cebu City waters',
+    location: 'Cebu Philippines waters',
     image: '/images/news/coastal-clean-up-drive.jpg',
     excerpt:
       'Pink Dragons joined Bantay Dagat and government agencies for a coastal clean-up before sea training — protecting the waters we paddle.',
