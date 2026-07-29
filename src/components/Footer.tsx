@@ -12,6 +12,7 @@ export function Footer() {
       </div>
       <div className="footer-links">
         <Link to="/members">Members</Link>
+        <Link to="/stories">Stories</Link>
         <Link to="/merch">Merch</Link>
         <Link to="/news">News</Link>
         <a href="mailto:admin@pinkdragons.ph">Email</a>

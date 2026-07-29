@@ -3,6 +3,8 @@ export type Member = {
   name: string
   role: string
   image: string
+  /** Breast cancer survivor */
+  survivor?: boolean
 }
 
 const incorporatorIds = [
@@ -30,6 +32,7 @@ const allMembers: Member[] = [
     name: 'Ma. Liberty Rañoa',
     role: 'Team Captain · Paddler',
     image: '/images/members/ma-liberty-ranoa.png',
+    survivor: true,
   },
   {
     id: 'lirio-ludette-abellanosa',
@@ -60,6 +63,7 @@ const allMembers: Member[] = [
     name: 'Maria Augusta Amaquin',
     role: 'Paddler',
     image: '/images/members/maria-augusta-amaquin.png',
+    survivor: true,
   },
   {
     id: 'mary-ainne-artiaga',
@@ -96,24 +100,28 @@ const allMembers: Member[] = [
     name: 'Sarah Cañizar',
     role: 'Paddler',
     image: '/images/members/sarah-canizar.png',
+    survivor: true,
   },
   {
     id: 'isabel-egdamin',
     name: 'Isabel Egdamin',
     role: 'Paddler',
     image: '/images/members/isabel-egdamin.png',
+    survivor: true,
   },
   {
     id: 'jojemar-elarcosa',
     name: 'Jojemar Elarcosa',
     role: 'Paddler',
     image: '/images/members/jojemar-elarcosa.png',
+    survivor: true,
   },
   {
     id: 'gerrica-gonzalez',
     name: 'Gerrica Gonzalez',
     role: 'Paddler',
     image: '/images/members/gerrica-gonzalez.png',
+    survivor: true,
   },
   {
     id: 'hanna-mae-guerra',
@@ -126,12 +134,14 @@ const allMembers: Member[] = [
     name: 'Dorine Guy',
     role: 'Paddler',
     image: '/images/members/dorine-guy.png',
+    survivor: true,
   },
   {
     id: 'christy-lauron',
     name: 'Christy Lauron',
     role: 'Paddler',
     image: '/images/members/christy-lauron.png',
+    survivor: true,
   },
   {
     id: 'belle-lugait',
@@ -144,12 +154,14 @@ const allMembers: Member[] = [
     name: 'Sharon Rodriguez',
     role: 'Paddler',
     image: '/images/members/sharon-rodriguez.png',
+    survivor: true,
   },
   {
     id: 'vengie-sidano',
     name: 'Vengie Sidano',
     role: 'Paddler',
     image: '/images/members/vengie-sidano.png',
+    survivor: true,
   },
   {
     id: 'agnes-renallen-tanudra',
@@ -162,12 +174,14 @@ const allMembers: Member[] = [
     name: 'Marianne Claire Tubog',
     role: 'Paddler',
     image: '/images/members/marianne-claire-tubog.png',
+    survivor: true,
   },
   {
     id: 'jennifer-van-zweden',
     name: 'Jennifer Van Zweden',
     role: 'Paddler',
     image: '/images/members/jennifer-van-zweden.png',
+    survivor: true,
   },
   {
     id: 'lucrecia-valiente',
@@ -180,6 +194,7 @@ const allMembers: Member[] = [
     name: 'Mary Ann Bojos',
     role: 'Paddler',
     image: '/images/members/mary-ann-bojos.png',
+    survivor: true,
   },
   {
     id: 'nora-rosete',
@@ -240,6 +255,7 @@ const allMembers: Member[] = [
     name: 'Maricel Cortes',
     role: 'Paddler',
     image: '/images/members/maricel-cortes.png',
+    survivor: true,
   },
   {
     id: 'yuan-abellanosa',
@@ -294,4 +310,7 @@ export const incorporators: Member[] = incorporatorIds
 
 export const members: Member[] = allMembers
   .filter((member) => !incorporatorIdSet.has(member.id))
-  .sort(byLastName)
+  .sort((a, b) => {
+    const survivorDiff = Number(!!b.survivor) - Number(!!a.survivor)
+    return survivorDiff !== 0 ? survivorDiff : byLastName(a, b)
+  })

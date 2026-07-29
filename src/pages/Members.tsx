@@ -26,6 +26,12 @@ function MemberGrid({
           </div>
           <div className="member-card-meta">
             <h3>{member.name}</h3>
+            {member.survivor ? (
+              <p className="member-survivor">
+                <span aria-hidden="true">♥</span> BCS Survivor{' '}
+                <span aria-hidden="true">♥</span>
+              </p>
+            ) : null}
             <p className="member-role">{member.role}</p>
           </div>
         </li>
@@ -39,10 +45,13 @@ export function Members() {
     <div className="page members-page">
       <header className="page-header">
         <p className="eyebrow">Our team</p>
-        <h1>Members</h1>
+        <h1>Meet the Pink Dragons</h1>
         <p className="page-lede">
-          The paddlers and coaches of Pink Dragons Philippines — survivors and
-          allies paddling stronger together in Cebu City.
+          Every member of Pink Dragons Philippines has a unique story. Some are
+          breast cancer survivors reclaiming their strength. Others are
+          supporters, volunteers, and paddlers who stand beside them. Together,
+          we are more than a team. We are a family united by hope, courage, and
+          community.
         </p>
       </header>
 

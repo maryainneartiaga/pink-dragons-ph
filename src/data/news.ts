@@ -23,6 +23,32 @@ export type NewsArticle = {
 
 export const newsArticles: NewsArticle[] = [
   {
+    id: '8',
+    slug: 'recruiting-breast-cancer-survivors',
+    title: 'We are recruiting breast cancer survivors',
+    category: 'News',
+    date: '2026-07-29',
+    dateLabel: 'Jul 29, 2026',
+    location: 'Cebu City',
+    image: '/images/news/recruiting-breast-cancer-survivors.png',
+    excerpt:
+      'Pink Dragons Philippines is recruiting breast cancer survivors to join our dragon boat family — paddle with us toward strength, hope, and community.',
+    body: [
+      'Pink Dragons Philippines is recruiting breast cancer survivors to join our dragon boat team in Cebu City.',
+      'Whether you are reclaiming your strength after treatment or looking for a supportive community on the water, you belong here. Together we rise, we paddle, and we win.',
+      'Sea training is Saturdays and Sundays with a 5:30 AM call time at Il Corso, Cebu South Road Properties, Cebu City. Message us to join.',
+      'See the recruitment flyer and full Facebook announcement below.',
+    ],
+    images: ['/images/news/recruiting-breast-cancer-survivors.png'],
+    facebookEmbeds: [
+      {
+        src: 'https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fpermalink.php%3Fstory_fbid%3Dpfbid0Whj4e3Ncgck1rXvDLEkiZhBK5kLEJhGP6og6EcYHgU5aTNp5DfCDE56s5A63sj9xl%26id%3D61575777634750&show_text=true&width=500',
+        width: 500,
+        height: 699,
+      },
+    ],
+  },
+  {
     id: '1',
     slug: 'coastal-clean-up-drive',
     title: 'Coastal clean-up before sea training',
