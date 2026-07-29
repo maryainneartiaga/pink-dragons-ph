@@ -24,6 +24,10 @@ export function NewsArticle() {
 
   return (
     <article className="page news-article-page">
+      <Link className="btn btn-small news-article-back-btn" to="/news">
+        ← All articles
+      </Link>
+
       <header className="page-header news-article-header">
         <p className="eyebrow">{article.category}</p>
         <h1>{article.title}</h1>
@@ -37,11 +41,40 @@ export function NewsArticle() {
         {article.body.map((paragraph) => (
           <p key={paragraph}>{paragraph}</p>
         ))}
+        {article.images?.length ? (
+          <div className="news-article-gallery">
+            {article.images.map((src, index) => (
+              <img
+                key={src}
+                src={src}
+                alt={`${article.title} — photo ${index + 1}`}
+                loading="lazy"
+              />
+            ))}
+          </div>
+        ) : null}
+        {article.facebookEmbeds?.map((embed, index) => (
+          <div className="news-article-embed" key={embed.src}>
+            <iframe
+              title={`${article.title} — Facebook post ${index + 1}`}
+              src={embed.src}
+              width={embed.width}
+              height={embed.height}
+              style={{ border: 'none', overflow: 'hidden' }}
+              scrolling="no"
+              frameBorder={0}
+              allowFullScreen
+              allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+            />
+          </div>
+        ))}
       </div>
 
-      <p className="news-article-back">
-        <Link to="/news">← All news</Link>
-      </p>
+      <div className="news-article-back">
+        <Link className="btn btn-small" to="/news">
+          ← All articles
+        </Link>
+      </div>
     </article>
   )
 }

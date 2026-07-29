@@ -273,10 +273,25 @@ function lastName(name: string) {
   return parts[parts.length - 1]
 }
 
+function byLastName(a: Member, b: Member) {
+  return lastName(a.name).localeCompare(lastName(b.name), 'en', {
+    sensitivity: 'base',
+  })
+}
+
+function leadershipRank(member: Member) {
+  if (/coach/i.test(member.role)) return 0
+  if (/captain/i.test(member.role)) return 1
+  return 2
+}
+
 export const incorporators: Member[] = incorporatorIds
   .map((id) => byId[id])
-  .sort((a, b) => lastName(a.name).localeCompare(lastName(b.name), 'en', { sensitivity: 'base' }))
+  .sort((a, b) => {
+    const rankDiff = leadershipRank(a) - leadershipRank(b)
+    return rankDiff !== 0 ? rankDiff : byLastName(a, b)
+  })
 
 export const members: Member[] = allMembers
   .filter((member) => !incorporatorIdSet.has(member.id))
-  .sort((a, b) => lastName(a.name).localeCompare(lastName(b.name), 'en', { sensitivity: 'base' }))
+  .sort(byLastName)

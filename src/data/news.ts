@@ -1,5 +1,11 @@
 export type NewsCategory = 'Event' | 'Race' | 'News'
 
+export type FacebookEmbed = {
+  src: string
+  width: number
+  height: number
+}
+
 export type NewsArticle = {
   id: string
   slug: string
@@ -10,108 +16,200 @@ export type NewsArticle = {
   excerpt: string
   body: string[]
   image: string
+  images?: string[]
   location?: string
+  facebookEmbeds?: FacebookEmbed[]
 }
 
 export const newsArticles: NewsArticle[] = [
   {
     id: '1',
-    slug: 'cebu-harbor-practice-open-day',
-    title: 'Open practice day for survivors and supporters',
-    category: 'Event',
-    date: '2026-08-09',
-    dateLabel: 'Aug 9, 2026',
+    slug: 'coastal-clean-up-drive',
+    title: 'Coastal clean-up before sea training',
+    category: 'News',
+    date: '2026-06-28',
+    dateLabel: 'Jun 28, 2026',
     location: 'Cebu City waters',
-    image: '/images/hero/03.png',
+    image: '/images/news/coastal-clean-up-drive.jpg',
     excerpt:
-      'Join us on the dock for a welcoming practice morning — paddling basics, stretch circle, and stories from the crew.',
+      'Pink Dragons joined Bantay Dagat and government agencies for a coastal clean-up before sea training — protecting the waters we paddle.',
     body: [
-      'Pink Dragons Philippines is opening a practice morning for breast cancer survivors, caregivers, and friends who want to feel the water with us.',
-      'No race experience needed. We’ll cover safety, basic stroke technique, and how our crew stays connected on and off the boat. Light merch and awareness ribbons will be available.',
-      'Message us on Facebook to reserve a spot. Wear comfortable clothes you can get wet, and bring water, sunscreen, and a big heart.',
+      'Before we hit the water for sea training, Pink Dragons Philippines joined forces with Bantay Dagat and various government agencies for a coastal clean-up.',
+      'As dragon boat paddlers, the sea is more than our training ground — it is a resource we must protect. We don’t just paddle; we do our part to care for the environment so future generations can continue to enjoy and appreciate our waters.',
+      'Thank you to everyone who volunteered their time and effort. Together we rise, together we paddle, together we protect. See the full update below.',
+    ],
+    facebookEmbeds: [
+      {
+        src: 'https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fpermalink.php%3Fstory_fbid%3Dpfbid0jcoDruTgXijoxRYK7uPzdneENfVMNprDFQNFJQvAEH2uqiEzmTKtbNYnuDACjF1Ml%26id%3D61575777634750&show_text=true&width=500',
+        width: 500,
+        height: 746,
+      },
     ],
   },
   {
     id: '2',
-    slug: 'regional-dragon-boat-regatta-2026',
-    title: 'Pink Dragons enter regional regatta this September',
-    category: 'Race',
-    date: '2026-09-20',
-    dateLabel: 'Sep 20–21, 2026',
-    location: 'Central Visayas',
-    image: '/images/hero/boat-action.jpg',
+    slug: 'mami-run-2026',
+    title: '6K finish at MAMI Run 2026',
+    category: 'Event',
+    date: '2026-05-10',
+    dateLabel: 'May 10, 2026',
+    image: '/images/news/mami-run-2026.jpg',
     excerpt:
-      'Our amateur crew is training for a two-day regional dragon boat meet — racing for strength, sisterhood, and awareness.',
+      'Pink Dragons ran with purpose at MAMI Run 2026 for Mother’s Day — celebrating strength, sisterhood, and Mami Weng’s inspiring event.',
     body: [
-      'After months of early call times, Pink Dragons Philippines will race at the regional dragon boat regatta this September.',
-      'We’ll compete as an amateur survivors’ crew, carrying our pink and our mission: reclaim strength, build lasting connections, and inspire others.',
-      'Cheer squads, families, and partners are welcome on race day. Follow our Facebook page for heat schedules, live updates, and volunteer needs.',
+      'Today, we ran with purpose, joy, and gratitude at MAMI Run 2026 in celebration of Mother’s Day. More than crossing the finish line, this run was about honoring the strength, love, and resilience of all mothers.',
+      'Our Pink Dragons family proudly joined this meaningful fun run to support our dear Mami Weng. Congratulations to Mami Weng for organizing this inspiring event, and to our strong mommies of Pink Dragons PH for conquering the 6K.',
+      'Celebrating Mother’s Day with fitness, sisterhood, and purpose made this day even more special. See the full recap below.',
+    ],
+    facebookEmbeds: [
+      {
+        src: 'https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fpermalink.php%3Fstory_fbid%3Dpfbid0w7CRjarTSRUw398FVifnZBnXXUPPGhZBeFfh8BEfDQHQ4jWvnL2yTi9LUCjqfPVul%26id%3D61575777634750&show_text=true&width=500',
+        width: 500,
+        height: 746,
+      },
     ],
   },
   {
     id: '3',
-    slug: 'breast-cancer-awareness-month-paddle',
-    title: 'October awareness paddle & community day',
-    category: 'Event',
-    date: '2026-10-11',
-    dateLabel: 'Oct 11, 2026',
-    location: 'Cebu City',
-    image: '/images/hero/05.png',
+    slug: 'dragon-boat-gift-universidad-zamboanga',
+    title: 'A gift that moves us forward',
+    category: 'News',
+    date: '2025-07-20',
+    dateLabel: 'Jul 20, 2025',
+    image: '/images/news/dragon-boat-gift-universidad-zamboanga.jpg',
     excerpt:
-      'For Breast Cancer Awareness Month, we’re hosting a community paddle, survivor stories, and a pink merch booth.',
+      'Universidad de Zamboanga donates a dragon boat to Pink Dragons Philippines — a powerful symbol of hope for our survivor community.',
     body: [
-      'October is Breast Cancer Awareness Month — and Pink Dragons will mark it the way we know best: together, on the water.',
-      'Expect a short ceremonial paddle, survivor sharings, and a fundraiser booth for jerseys and jackets. Proceeds support awareness, support programs, and survivor assistance.',
-      'Companies and partners interested in sponsoring the day can reach Team Captain Ma. Liberty Rañoa through our Facebook page.',
+      'We extend our heartfelt gratitude to President Abram M. Eustaquio, MBA of the Universidad de Zamboanga for his incredible support and generosity to Pink Dragons Philippines.',
+      'His donation of a dragon boat is more than a gift — it’s a powerful symbol of hope, strength, and solidarity for our breast cancer survivor community. Deep thanks also go to the Universidad de Zamboanga administrative staff, Coach Natski of Filipino Dragons Singapore, CGY Oro Dragons, BUGSAY Mindanao, and Coach Jun Cañete for helping bring this boat home.',
+      'Because of all of you, we paddle forward — together, stronger, and more inspired than ever. Watch the full thank-you post below.',
+    ],
+    facebookEmbeds: [
+      {
+        src: 'https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fpermalink.php%3Fstory_fbid%3Dpfbid02ScxTpCZxhsqcFpfJigsfqksQxfQyaja4rVuk9Lupuk6Cb1RJaEDNi4ZdVE3NYjH7l%26id%3D61575777634750&show_text=true&width=500',
+        width: 500,
+        height: 726,
+      },
     ],
   },
   {
     id: '4',
-    slug: 'welcome-new-paddlers-2026',
-    title: 'Welcome to our newest paddlers',
-    category: 'News',
-    date: '2026-07-15',
-    dateLabel: 'Jul 15, 2026',
-    image: '/images/hero/01.png',
+    slug: 'run-for-hope-registration',
+    title: 'Register now for Run for Hope: Pink Dragons 10K Challenge',
+    category: 'Event',
+    date: '2026-07-29',
+    dateLabel: 'Jul 29, 2026',
+    location: 'Mandani Bay, Mandaue City',
+    image: '/images/news/run-for-hope-registration.jpg',
     excerpt:
-      'New faces joined the boat this season — survivors and allies learning the drum, the stroke, and the sisterhood.',
+      'Registration is open for Run for Hope on October 4, 2026 — 3K, 5K, and 10K options, with every kilometer supporting breast cancer patients and survivors.',
     body: [
-      'Every season, Pink Dragons grows a little louder and a little stronger. We’re thrilled to welcome new paddlers who found us through support groups, friends, and our Facebook community.',
-      'Under Head Coach Christian Ian Sy, newcomers start with fundamentals and safety before moving into race-pace training. Veterans mentor seat partners so no one learns alone.',
-      'If you’re a survivor ready to paddle — or someone who wants to support from the dock — you’re invited. Stronger together.',
+      'Run for Hope: Pink Dragons Philippines 10K Challenge is set for October 4, 2026 at Mandani Bay, Mandaue City — and the route preview is out.',
+      'Whether you’re joining the 10K race or the 3K/5K for cancer patients, survivors, and beginners, knowing the course helps you pace yourself and enjoy every step. Every kilometer supports breast cancer patients and survivors through Pink Dragons Philippines.',
+      'Race kits include an event shirt, finisher’s medal, race bib, post-race meal, and hydration.',
+      '🏅 Every registered participant will receive a finisher’s medal!',
+      'Register now and support Pink Dragons Philippines; a Breast Cancer Survivor Dragon Boat Team dedicated to strength, hope, and resilience.',
+      'Every registration helps us continue our mission of empowering survivors, promoting wellness, and inspiring our community.',
+      'Together we rise. Together we paddle. Together we win. 💗 #PinkDragonsPh #RunForACause #Run4Hope',
+    ],
+    images: [
+      '/images/news/run-for-hope-medals.jpg',
+      '/images/news/run-for-hope-virtual-qr.jpg',
+      '/images/news/run-for-hope-ground-qr.jpg',
+    ],
+    facebookEmbeds: [
+      {
+        src: 'https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fpermalink.php%3Fstory_fbid%3Dpfbid0xGacvdXQFC1yDMZYRYCDR9om3UQqbcbAAf6FBunxcaY7EN9Kbdk9Aj9idFPD9QNzl%26id%3D61575777634750&show_text=true&width=500',
+        width: 500,
+        height: 771,
+      },
+      {
+        src: 'https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fpermalink.php%3Fstory_fbid%3Dpfbid02wcgbd5jSfff2t8ezice3nz9WpnqpNAFquEeoey5XQn6RHdEz4aPjCQY2CLNSU6Anl%26id%3D61590396633394&show_text=true&width=500',
+        width: 500,
+        height: 754,
+      },
     ],
   },
   {
     id: '5',
-    slug: 'hualien-reflections',
-    title: 'Reflections from racing abroad',
-    category: 'News',
-    date: '2025-11-02',
-    dateLabel: 'Nov 2, 2025',
+    slug: 'hualien-debut-race-2025',
+    title: 'Debut race in Hualien, Taiwan',
+    category: 'Race',
+    date: '2025-10-26',
+    dateLabel: 'Oct 26, 2025',
     location: 'Hualien, Taiwan',
-    image: '/images/hero/07.png',
+    image: '/images/news/hualien-debut-race-2025.jpg',
     excerpt:
-      'Crew members who raced internationally share what the journey taught them about courage, gratitude, and Filipino spirit.',
+      'Pink Dragons Philippines made their international debut at the Hualien Pacific International Dragon Boat Festival alongside CGY Oro Dragons.',
     body: [
-      'When Pink Dragons paddlers joined friends abroad for international competition, the race became more than medals — it was faith, courage, and gratitude in motion.',
-      'Representing survivor athletes on a world stage reminded us why we paddle: life after cancer can be powerful, joyful, and loud.',
-      'Thank you to every coach, teammate, and supporter who made the journey possible. The boat carries all of you.',
+      'The waves of Hualien carried not just boats, but stories of courage and unity — and in 2025, Pink Dragons Philippines proudly stood among them at the Hualien Pacific International Dragon Boat Festival.',
+      'Together with partner team CGY Oro Dragons – Philippines, Cebuano paddlers Coach Christian Ian Sy, Gigi Gonzalez, Angie Amaquin, and Rowena Ajero paddled with heart — bringing honor to the country and proving that strength and survivorship know no limits.',
+      'This race was a celebration of life, courage, and community. Once a Pink Dragon, always a fighter — on water and in life. See the full race recap below.',
+    ],
+    facebookEmbeds: [
+      {
+        src: 'https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fpermalink.php%3Fstory_fbid%3Dpfbid0nV1rVNAfWXVSGk5QfCuprEJM48G1cXWhbqT2grERvAj7r9Fvw2s7CpHC1gynf2Sxl%26id%3D61575777634750&show_text=true&width=500',
+        width: 500,
+        height: 755,
+      },
     ],
   },
   {
     id: '6',
-    slug: 'mothers-day-invite-survivors',
-    title: 'Mother’s Day invitation to survivors',
-    category: 'News',
-    date: '2026-05-10',
-    dateLabel: 'May 10, 2026',
-    image: '/images/hero/02.png',
+    slug: 'nustar-dragon-boat-regatta-2026',
+    title: 'Registered for NUSTAR Dragon Boat Regatta 2026',
+    category: 'Race',
+    date: '2026-07-22',
+    dateLabel: 'Jul 22, 2026',
+    location: 'Cebu',
+    image: '/images/news/nustar-dragon-boat-regatta-2026.jpg',
     excerpt:
-      'Team Captain Ma. Liberty Rañoa invites more breast cancer survivors to join the crew this Mother’s Day season.',
+      'Pink Dragons Philippines is among the first teams registered for the NUSTAR Dragon Boat Regatta, September 18–20, 2026.',
     body: [
-      'Led by president and team captain Ma. Liberty Rañoa — a longtime breast cancer survivor — Pink Dragons Philippines continues calling survivors to the water.',
-      'Dragon boat is sport and therapy: rhythm, community, and a place where arms, lungs, and spirits remember their strength.',
-      'Our mission goes beyond racing. We are here to inspire, support, and remind every survivor that they are not alone.',
+      'We are proud to be among the first batch of teams registered for the NUSTAR Dragon Boat Regatta 2026, racing September 18–20 alongside crews from across the country.',
+      'Fellow first-batch teams include Aklan Dagyab, Bakunawa, Bohol Paddlers, Manila Klasiko, PNP Dragon Boat Team, Siargao Dragons, and University of the Philippines — with more paddlers still welcome to join.',
+      'Registration and race details are available through NUSTAR. See the official team announcement below.',
+    ],
+    facebookEmbeds: [
+      {
+        src: 'https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fphoto.php%3Ffbid%3D122174615534942917%26set%3Da.122106720644942917%26type%3D3&show_text=false&width=500',
+        width: 500,
+        height: 652,
+      },
+    ],
+  },
+  {
+    id: '7',
+    slug: 'mt-manunggal-climb-for-hope',
+    title: 'Climb for Hope at Mt. Manunggal',
+    category: 'News',
+    date: '2025-07-15',
+    dateLabel: 'Jul 15, 2025',
+    location: 'Mt. Manunggal, Cebu',
+    image: '/images/news/mt-manunggal-climb-for-hope.jpg',
+    excerpt:
+      'For the first time in Cebu’s history, breast cancer survivors from Pink Dragons reached the summit of Mt. Manunggal — a climb for hope.',
+    body: [
+      'Mt. Manunggal witnessed something extraordinary. For the first time in Cebu’s history, a group of cancer survivors reached its summit — not just as climbers, but as living symbols of courage, healing, and the will to keep moving forward.',
+      'Congratulations to Kap. Ma. Liberty Rañoa, Angie Amaquin, Babie Egdamin, and Dorine Guy. From chemo chairs to mountaintops, these warriors dedicated the climb to those still in the fight, those we’ve lost, and every survivor who believes there’s life beyond diagnosis.',
+      'Deep thanks to the organizers, sponsors, and partners who made this Climb for Hope possible. See the full posts from the mountain below.',
+    ],
+    facebookEmbeds: [
+      {
+        src: 'https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fpermalink.php%3Fstory_fbid%3Dpfbid02EVXzc3xgv39TRVK3xX24aYNoz6xSWpNrzWfH65tLodr5TqTv9cELPknJHDaLpVUcl%26id%3D61575777634750&show_text=true&width=500',
+        width: 500,
+        height: 746,
+      },
+      {
+        src: 'https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fpermalink.php%3Fstory_fbid%3Dpfbid0HbWmW32LTkTGrxeM8GGF92HWMERjN97zkDFKxDfjeAs6FhZJarVCtJcn4nYeJDkzl%26id%3D61575777634750&show_text=true&width=500',
+        width: 500,
+        height: 823,
+      },
+      {
+        src: 'https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fpermalink.php%3Fstory_fbid%3Dpfbid02o7bkG3715fJHLq2DSnbX7EThko2SeMqyz7pvBKG68wGiUMnrcLqMmWdJvS9gALZXl%26id%3D61575777634750&show_text=true&width=500',
+        width: 500,
+        height: 740,
+      },
     ],
   },
 ]

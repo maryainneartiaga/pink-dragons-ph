@@ -57,16 +57,24 @@ export function News() {
             style={{ animationDelay: `${index * 50}ms` }}
           >
             <Link to={`/news/${article.slug}`} className="news-item-link">
-              <div className="news-item-top">
-                <span className="news-category">{article.category}</span>
-                <time dateTime={article.date}>{article.dateLabel}</time>
+              <img
+                className="news-item-image"
+                src={article.image}
+                alt=""
+                loading="lazy"
+              />
+              <div className="news-item-copy">
+                <div className="news-item-top">
+                  <span className="news-category">{article.category}</span>
+                  <time dateTime={article.date}>{article.dateLabel}</time>
+                </div>
+                <h2>{article.title}</h2>
+                {article.location ? (
+                  <p className="news-location">{article.location}</p>
+                ) : null}
+                <p className="news-excerpt">{article.excerpt}</p>
+                <span className="news-read">Read article →</span>
               </div>
-              <h2>{article.title}</h2>
-              {article.location ? (
-                <p className="news-location">{article.location}</p>
-              ) : null}
-              <p className="news-excerpt">{article.excerpt}</p>
-              <span className="news-read">Read article →</span>
             </Link>
           </li>
         ))}
