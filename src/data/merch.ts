@@ -20,16 +20,6 @@ export const merchItems: MerchItem[] = [
     slogan: 'More than a game, it’s a cause.',
   },
   {
-    id: 'jersey-cause',
-    name: 'Jersey for a Cause',
-    price: '₱650',
-    description:
-      'Short-sleeve race jersey in hot pink with scale pattern on top and wave stripes below. Front and back dragon crest with Philippine flag at the nape.',
-    tag: 'Jersey',
-    image: '/images/merch/jersey-cause.png',
-    slogan: 'Honor survivors. Support research. Inspire hope.',
-  },
-  {
     id: 'jersey-longsleeve',
     name: 'Long Sleeve Jersey',
     price: '₱750',

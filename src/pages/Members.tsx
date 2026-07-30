@@ -28,8 +28,17 @@ function MemberGrid({
             <h3>{member.name}</h3>
             {member.survivor ? (
               <p className="member-survivor">
-                <span aria-hidden="true">♥</span> BCS Survivor{' '}
-                <span aria-hidden="true">♥</span>
+                <svg
+                  className="member-survivor-icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M9.2 3.2c1.1-1.1 2.5-.8 3.1.5l.2.5.2-.5c.6-1.3 2-1.6 3.1-.5 1.2 1.2 1.2 3.2.1 5.2L13.8 12l3.5 7.4-2.5 1.2-2.3-5-2.3 5-2.5-1.2 3.5-7.4-2.1-3.6c-1.1-2-1.1-4 .1-5.2Z"
+                    fill="currentColor"
+                  />
+                </svg>
+                Breast Cancer Survivor
               </p>
             ) : null}
             <p className="member-role">{member.role}</p>

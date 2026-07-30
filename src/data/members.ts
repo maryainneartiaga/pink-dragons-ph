@@ -85,7 +85,7 @@ const allMembers: Member[] = [
   },
   {
     id: 'von-busi',
-    name: 'Von Busi',
+    name: 'Von Antone Busi',
     role: 'Paddler',
     image: '/images/members/von-busi.png',
   },
@@ -145,7 +145,7 @@ const allMembers: Member[] = [
   },
   {
     id: 'belle-lugait',
-    name: 'Belle Lugait',
+    name: 'Belle Durens',
     role: 'Paddler',
     image: '/images/members/belle-lugait.png',
   },
@@ -228,7 +228,7 @@ const allMembers: Member[] = [
   },
   {
     id: 'hanna-remonte',
-    name: 'Hanna Remonte',
+    name: 'Jhoanna Remonte',
     role: 'Paddler',
     image: '/images/members/hanna-remonte.png',
   },
