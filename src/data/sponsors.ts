@@ -26,11 +26,12 @@ export const partnerSponsors: PartnerSponsor[] = [
   },
   {
     name: 'Bugsay Mindanao — Thousand Paddles',
+    logo: '/images/sponsors/thousand-paddles.png',
   },
 ]
 
 export const donorSponsors = [
-  'Lucrecia Vallente',
+  'Lucrecia McIntyre',
   'Lilibeth Dela Peña Beck',
   'Brenda Portugaliza',
   'Rona Noguera',

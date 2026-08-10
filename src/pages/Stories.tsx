@@ -1,10 +1,14 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState, type TouchEvent } from 'react'
 import { stories } from '../data/stories'
+
+const SWIPE_THRESHOLD_PX = 48
 
 export function Stories() {
   const [activeIndex, setActiveIndex] = useState(0)
   const [direction, setDirection] = useState<'previous' | 'next'>('next')
   const [isLightboxOpen, setIsLightboxOpen] = useState(false)
+  const swipeStart = useRef<{ x: number; y: number } | null>(null)
+  const didSwipe = useRef(false)
   const story = stories[activeIndex]
 
   const showPrevious = () => {
@@ -25,6 +29,41 @@ export function Stories() {
 
   const openLightbox = () => setIsLightboxOpen(true)
   const closeLightbox = () => setIsLightboxOpen(false)
+
+  const onSwipeStart = (clientX: number, clientY: number) => {
+    swipeStart.current = { x: clientX, y: clientY }
+    didSwipe.current = false
+  }
+
+  const onSwipeEnd = (clientX: number, clientY: number) => {
+    if (!swipeStart.current) return
+
+    const dx = clientX - swipeStart.current.x
+    const dy = clientY - swipeStart.current.y
+    swipeStart.current = null
+
+    if (Math.abs(dx) < SWIPE_THRESHOLD_PX || Math.abs(dx) <= Math.abs(dy)) {
+      return
+    }
+
+    didSwipe.current = true
+    if (dx < 0) showNext()
+    else showPrevious()
+  }
+
+  const swipeHandlers = {
+    onTouchStart: (event: TouchEvent) => {
+      const touch = event.changedTouches[0]
+      onSwipeStart(touch.clientX, touch.clientY)
+    },
+    onTouchEnd: (event: TouchEvent) => {
+      const touch = event.changedTouches[0]
+      onSwipeEnd(touch.clientX, touch.clientY)
+    },
+    onTouchCancel: () => {
+      swipeStart.current = null
+    },
+  }
 
   useEffect(() => {
     if (!isLightboxOpen) return
@@ -91,6 +130,7 @@ export function Stories() {
           className={`story-entry story-entry-${direction}`}
           aria-roledescription="slide"
           aria-label={`${activeIndex + 1} of ${stories.length}: ${story.name}`}
+          {...swipeHandlers}
         >
           <div className="story-entry-header">
             <h2>{story.name}</h2>
@@ -99,13 +139,20 @@ export function Stories() {
           <button
             className="story-entry-image-button"
             type="button"
-            onClick={openLightbox}
+            onClick={() => {
+              if (didSwipe.current) {
+                didSwipe.current = false
+                return
+              }
+              openLightbox()
+            }}
             aria-label={`View ${story.name}'s story full screen`}
           >
             <img
               className="story-entry-image"
               src={story.image}
               alt={`${story.name} — story of strength`}
+              draggable={false}
             />
             <span className="story-entry-zoom" aria-hidden="true">
               View full screen
@@ -137,7 +184,14 @@ export function Stories() {
           role="dialog"
           aria-modal="true"
           aria-label={`${story.name} full screen story`}
-          onClick={closeLightbox}
+          onClick={() => {
+            if (didSwipe.current) {
+              didSwipe.current = false
+              return
+            }
+            closeLightbox()
+          }}
+          {...swipeHandlers}
         >
           <button
             className="story-lightbox-close"
@@ -163,7 +217,10 @@ export function Stories() {
             className="story-lightbox-image"
             src={story.image}
             alt={`${story.name} — story of strength`}
-            onClick={(event) => event.stopPropagation()}
+            draggable={false}
+            onClick={(event) => {
+              event.stopPropagation()
+            }}
           />
           <button
             className="story-lightbox-nav story-lightbox-next"

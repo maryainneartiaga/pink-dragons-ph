@@ -66,6 +66,12 @@ const allMembers: Member[] = [
     survivor: true,
   },
   {
+    id: 'eva-arquisolas',
+    name: 'Eva Arquisolas',
+    role: 'Paddler',
+    image: '/images/members/eva-arquisolas.png',
+  },
+  {
     id: 'mary-ainne-artiaga',
     name: 'Mary Ainne Artiaga',
     role: 'Paddler',
@@ -312,6 +318,9 @@ export const incorporators: Member[] = incorporatorIds
 export const members: Member[] = allMembers
   .filter((member) => !incorporatorIdSet.has(member.id))
   .sort((a, b) => {
+    // Keep Eva Arquisolas at the end (not in A–Z order).
+    if (a.id === 'eva-arquisolas') return 1
+    if (b.id === 'eva-arquisolas') return -1
     const survivorDiff = Number(!!b.survivor) - Number(!!a.survivor)
     return survivorDiff !== 0 ? survivorDiff : byLastName(a, b)
   })

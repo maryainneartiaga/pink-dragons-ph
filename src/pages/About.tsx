@@ -452,7 +452,6 @@ export function About() {
         <div className="about-grid">
           <article className="about-card">
             <p className="eyebrow">Vision</p>
-            <h2>Leading with wellness, empowerment, and hope.</h2>
             <ul className="about-point-list">
               {visionPoints.map((point) => (
                 <li key={point.title} className="about-point-item">
@@ -470,7 +469,6 @@ export function About() {
 
           <article className="about-card">
             <p className="eyebrow">Mission</p>
-            <h2>Empowered by the water.</h2>
             <p>
               Pink Dragons Philippines Dragon Boat Team Inc. is committed to
               empowering and inspiring breast cancer survivors through the
@@ -505,7 +503,6 @@ export function About() {
 
       <section className="about-section">
         <p className="eyebrow">Core values</p>
-        <h2 className="about-values-title">What guides our crew</h2>
         <div className="about-values">
           {coreValues.map((value) => (
             <article key={value.title} className="about-value">

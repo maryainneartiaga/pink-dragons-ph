@@ -114,46 +114,39 @@ export function Home() {
         </div>
       </section>
 
-      <section className="section sponsors" aria-label="Boat sponsors">
+      <section className="section sponsors" aria-label="Donors, sponsors, and partners">
         <div className="section-inner sponsors-inner">
           <p className="eyebrow">With gratitude</p>
-          <h2>Thanks to our boat sponsors</h2>
+          <h2>Thanks to our donors, sponsors & partners</h2>
           <p className="sponsors-lede">
-            Boat donors, sponsors, and partners who help keep Pink Dragons on
-            the water.
+            The people and teams who help keep Pink Dragons on the water.
           </p>
 
           <div className="sponsors-groups">
-            <div className="sponsors-group">
-              <h3>Partners</h3>
-              <ul className="sponsors-logos">
-                {partnerSponsors.map((partner) => (
-                  <li key={partner.name}>
-                    {partner.logo ? (
-                      <img
-                        className="sponsors-logo"
-                        src={partner.logo}
-                        alt=""
-                      />
-                    ) : (
-                      <span
-                        className="sponsors-logo sponsors-logo-placeholder"
-                        aria-hidden="true"
-                      />
-                    )}
-                    <span className="sponsors-logo-name">{partner.name}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <div className="sponsors-group">
-              <h3>Donors & sponsors</h3>
-              <ul className="sponsors-list">
-                {donorSponsors.map((name) => (
-                  <li key={name}>{name}</li>
-                ))}
-              </ul>
-            </div>
+            <ul className="sponsors-logos">
+              {partnerSponsors.map((partner) => (
+                <li key={partner.name}>
+                  {partner.logo ? (
+                    <img
+                      className="sponsors-logo"
+                      src={partner.logo}
+                      alt=""
+                    />
+                  ) : (
+                    <span
+                      className="sponsors-logo sponsors-logo-placeholder"
+                      aria-hidden="true"
+                    />
+                  )}
+                  <span className="sponsors-logo-name">{partner.name}</span>
+                </li>
+              ))}
+            </ul>
+            <ul className="sponsors-list">
+              {donorSponsors.map((name) => (
+                <li key={name}>{name}</li>
+              ))}
+            </ul>
           </div>
         </div>
       </section>
