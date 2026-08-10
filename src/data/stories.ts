@@ -9,7 +9,7 @@ export const stories: Story[] = [
   {
     id: 'isabel-egdamin',
     name: 'Isabel Asenjo-Egdamin',
-    status: '5 years BCS Survivor · Stage 3B · Paddler',
+    status: '5 years Breast Cancer Survivor · Stage 3B · Paddler',
     image: '/images/stories/isabel-egdamin.png',
   },
   {
@@ -21,13 +21,13 @@ export const stories: Story[] = [
   {
     id: 'maria-augusta-amaquin',
     name: 'Maria Augusta A. Amaquin',
-    status: '8 years BCS Survivor · Stage 3A · Paddler',
+    status: '8 years Breast Cancer Survivor · Stage 3A · Paddler',
     image: '/images/stories/maria-augusta-amaquin.png',
   },
   {
     id: 'jennifer-van-zweden',
     name: 'Jennifer Van Zweden',
-    status: '2 years and 11 months BCS Survivor · Stage 2B · Paddler',
+    status: '2 years and 11 months Breast Cancer Survivor · Stage 2B · Paddler',
     image: '/images/stories/jennifer-van-zweden.png',
   },
   {
@@ -58,25 +58,25 @@ export const stories: Story[] = [
   {
     id: 'marianne-claire-tubog',
     name: 'Marianne Claire Gloria-Tubog',
-    status: '2 years BCS Survivor · Stage 2A · Paddler',
+    status: '2 years Breast Cancer Survivor · Stage 2A · Paddler',
     image: '/images/stories/marianne-claire-tubog.png',
   },
   {
     id: 'sharon-rodriguez',
     name: 'Sharon Rodriguez',
-    status: '14 years and 7 months BCS Survivor · Stage 2A · Paddler',
+    status: '14 years and 7 months Breast Cancer Survivor · Stage 2A · Paddler',
     image: '/images/stories/sharon-rodriguez.png',
   },
   {
     id: 'april-busi',
     name: 'April C. Busi',
-    status: '4 years BCS Survivor · Stage 1 · Paddler',
+    status: '4 years Breast Cancer Survivor · Stage 1 · Paddler',
     image: '/images/stories/april-busi.png',
   },
   {
     id: 'maricel-cortes',
     name: 'Maricel Cortes',
-    status: '7 months BCS Survivor · Stage 2A · Paddler',
+    status: '7 months Breast Cancer Survivor · Stage 2A · Paddler',
     image: '/images/stories/maricel-cortes.png',
   },
   {
@@ -100,19 +100,19 @@ export const stories: Story[] = [
   {
     id: 'dorine-guy',
     name: 'Dorine T. Guy',
-    status: '3 years BCS Survivor · Stage 1A · Paddler',
+    status: '3 years Breast Cancer Survivor · Stage 1A · Paddler',
     image: '/images/stories/dorine-guy.png',
   },
   {
     id: 'vengie-sidano',
     name: 'Vengie Garbo Sidano',
-    status: '3 years and 7 months BCS Survivor · Stage 2A · Paddler',
+    status: '3 years and 7 months Breast Cancer Survivor · Stage 2A · Paddler',
     image: '/images/stories/vengie-sidano.png',
   },
   {
     id: 'gerrica-gonzalez',
     name: 'Gigi Gonzalez',
-    status: '8 years BCS Survivor · Stage 3A · Paddler',
+    status: '8 years Breast Cancer Survivor · Stage 3A · Paddler',
     image: '/images/stories/gerrica-gonzalez.png',
   },
   {
@@ -130,13 +130,13 @@ export const stories: Story[] = [
   {
     id: 'ma-liberty-ranoa',
     name: 'Ma. Liberty Alvizo Rañoa',
-    status: '15 years BCS Survivor · Stage 2B · Paddler',
+    status: '15 years Breast Cancer Survivor · Stage 2B · Paddler',
     image: '/images/stories/ma-liberty-ranoa.png',
   },
   {
     id: 'mary-ann-bojos',
     name: 'Mary Ann Sacristan-Bojos',
-    status: '12 years BCS Survivor · Stage 3B · Paddler',
+    status: '12 years Breast Cancer Survivor · Stage 3B · Paddler',
     image: '/images/stories/mary-ann-bojos.png',
   },
 ]
