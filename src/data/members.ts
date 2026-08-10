@@ -82,6 +82,7 @@ const allMembers: Member[] = [
     name: 'April Busi',
     role: 'Paddler',
     image: '/images/members/april-busi.png',
+    survivor: true,
   },
   {
     id: 'von-busi',

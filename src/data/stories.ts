@@ -92,6 +92,12 @@ export const stories: Story[] = [
     image: '/images/stories/yuan-abellanosa.png',
   },
   {
+    id: 'iyong-abellanosa',
+    name: 'Iyong Abellanosa',
+    status: 'Supporter · Paddler',
+    image: '/images/stories/iyong-abellanosa.png',
+  },
+  {
     id: 'dorine-guy',
     name: 'Dorine T. Guy',
     status: '3 years BCS Survivor · Stage 1A · Paddler',

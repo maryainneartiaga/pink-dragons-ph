@@ -40,4 +40,5 @@ export const donorSponsors = [
   'Jachin Jace Jose Reyes',
   'ARQ Builders',
   'Pink Dragons PH Incorporators',
+  'Cebu City Bantay Dagat',
 ] as const
