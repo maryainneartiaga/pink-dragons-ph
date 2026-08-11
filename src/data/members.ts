@@ -35,8 +35,8 @@ const allMembers: Member[] = [
     survivor: true,
   },
   {
-    id: 'lirio-ludette-abellanosa',
-    name: 'Lirio Ludette Abellanosa',
+    id: 'iyong-abellanosa',
+    name: 'Iyong Abellanosa',
     role: 'Paddler',
     image: '/images/members/lirio-ludette-abellanosa.png',
   },
