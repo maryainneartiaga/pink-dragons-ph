@@ -139,4 +139,16 @@ export const stories: Story[] = [
     status: '12 years Breast Cancer Survivor · Stage 3B · Paddler',
     image: '/images/stories/mary-ann-bojos.png',
   },
+  {
+    id: 'angelu-jane-amaquin',
+    name: 'Angelu Jane Amaquin',
+    status: 'Supporter · Paddler',
+    image: '/images/stories/angelu-jane-amaquin.png',
+  },
+  {
+    id: 'denise-june-rodriguez',
+    name: 'Denise June Rodriguez',
+    status: 'Supporter · Paddler',
+    image: '/images/stories/denise-june-rodriguez.png',
+  },
 ]

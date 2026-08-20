@@ -933,6 +933,26 @@
   border: 3px solid rgb(247 0 88 / 0.2);
 }
 
+.member-photo-button {
+  width: 100%;
+  padding: 0;
+  appearance: none;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  transition: border-color 0.2s var(--ease);
+}
+
+.member-photo-button:hover,
+.member-photo-button:focus-visible {
+  border-color: var(--rose);
+}
+
+.member-photo-button:focus-visible {
+  outline: 2px solid var(--rose);
+  outline-offset: 3px;
+}
+
 .member-card-image {
   width: 100%;
   height: 100%;
@@ -2500,7 +2520,8 @@
   .story-entry-image-button,
   .story-entry-zoom,
   .stories-carousel-button,
-  .stories-carousel-dot {
+  .stories-carousel-dot,
+  .member-photo-button {
     transition: none;
   }
 
