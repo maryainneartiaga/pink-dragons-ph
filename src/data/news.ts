@@ -23,6 +23,94 @@ export type NewsArticle = {
 
 export const newsArticles: NewsArticle[] = [
   {
+    id: '12',
+    slug: 'run-for-hope-10k-challenge-2026',
+    title: 'Thank you for running with us at Run for Hope',
+    category: 'Event',
+    date: '2026-10-03',
+    dateLabel: 'Oct 3, 2026',
+    location: 'Mandani Bay, Mandaue City',
+    image: '/images/news/run-for-hope-medals-2026.jpg',
+    excerpt:
+      'Run for Hope: Pink Dragons 10K Challenge brought runners together at Mandani Bay on October 3, 2026 — a celebration of life, strength, and breast cancer awareness.',
+    body: [
+      'From Pink Dragons Philippines, congratulations and thank you for running with us.',
+      'We ran for something bigger than ourselves. Run for Hope: Pink Dragons 10K Challenge was held October 3, 2026 at Mandani Bay, Mandaue City.',
+      'Every step carried a message: there is hope after cancer, there is life after diagnosis, and survivors are stronger than their hardest days.',
+      'To everyone who joined, supported our runners, shared our advocacy, and helped spread the message of breast cancer awareness — thank you. A few steps, a few kilometers, or a shared post became something powerful together.',
+      'You ran for the mothers, sisters, daughters, friends, and loved ones affected by breast cancer. You ran for those still fighting. You ran in honor of those we have lost. And you ran to celebrate those who survived and continue to live fully.',
+      'Today we celebrate you, because your support reminds every breast cancer survivor that they are not alone. Every step creates awareness. Every step inspires hope. Every step celebrates life.',
+      'Our heartfelt thanks to Mandani Bay, the Mandaue City Government, Virginia AlfaPRO, IPI, EastWest Bank, ROX, Mizuno, Fairchild Cebu Community Multipurpose Cooperative, Tronix Image Center, Pocari Sweat, Nature Spring, My H2O, USANA, LIONDRA, Asian Orthopedics, Dans-k Apparel, Pro Activ, Coco Running, ARQ Runners, Team Kap B Running Club, Centrum Runners Club, USANA Run Club, and Apasanon Runners. And to our amazing volunteers — you made it happen.',
+      'Together with Pink Dragons Philippines Dragon Boat Team and MAMI, we continue to paddle hope and paddle for life. Together we rise, we paddle, we win.',
+      'See the original post below.',
+    ],
+    images: ['/images/news/run-for-hope-medals-2026.jpg'],
+    facebookEmbeds: [
+      {
+        src: 'https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fpermalink.php%3Fstory_fbid%3Dpfbid02r3w84wpEDJkjuNrUWqusSFvQdHsw6xaM3DFEynnLoZ2MBdFvzCdyPkq348CELFD8l%26id%3D61575777634750&show_text=true&width=500',
+        width: 500,
+        height: 829,
+      },
+    ],
+  },
+  {
+    id: '11',
+    slug: 'ice-dragon-boat-race-xilinhot-2027',
+    title: 'Four Pink Dragons confirmed for the Ice Dragon Boat Race',
+    category: 'Race',
+    date: '2026-12-09',
+    dateLabel: 'Dec 9, 2026',
+    location: 'Xilinhot, Inner Mongolia',
+    image: '/images/news/asia-pink-warriors-xilinhot-2027.jpg',
+    excerpt:
+      'Four breast cancer survivors from Pink Dragons are confirmed for the Ice Dragon Boat Race in Xilinhot, January 14–17, 2027.',
+    body: [
+      'It’s official. Four Pink Dragons members, all breast cancer survivors, are confirmed to compete in the Ice Dragon Boat Race in Xilinhot, Inner Mongolia, January 14–17, 2027.',
+      'They will form a composite team with fellow breast cancer survivors from Hong Kong and Malaysia.',
+      'This opportunity was made possible through Coach Kris, who worked behind the scenes and negotiated with other teams so Pink Dragons could take part. Though he is no longer with us, his commitment and love for the team continue to open doors. His legacy lives on in every opportunity he helped create, and in every stroke we will take.',
+      'Coach, we will carry your dreams with us. This race will be more than a competition. It will be a tribute to you. Your Pink Dragons will paddle with pride, courage, and gratitude. You will forever be part of our journey.',
+      'See the original post below.',
+    ],
+    facebookEmbeds: [
+      {
+        src: 'https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fpermalink.php%3Fstory_fbid%3Dpfbid0nMfV3JHUM4C2hCSi5Fw7qRxAgT9WsDXY3it7G7J1gN5CDC2R9AoyH8cFui8wcMrvl%26id%3D61575777634750&show_text=true&width=500',
+        width: 500,
+        height: 683,
+      },
+    ],
+  },
+  {
+    id: '10',
+    slug: 'sarawak-international-dragon-boat-regatta-2026',
+    title: 'Our first medal at the Sarawak International Dragon Boat Regatta',
+    category: 'Race',
+    date: '2026-10-25',
+    dateLabel: 'Oct 25, 2026',
+    location: 'Kuching Waterfront, Sarawak River',
+    image: '/images/news/sarawak-medals-2026.jpg',
+    excerpt:
+      'Pink Dragons raced in Kuching, October 23–25, 2026, and brought home a first medal — 3rd runner-up in the Cancer category.',
+    body: [
+      'The excitement was real. Pink Dragons Philippines flew to Malaysia for the Sarawak International Dragon Boat Regatta, ready to represent the country, our cancer survivors, and our advocacy.',
+      'We raced October 23–25, 2026 on the Sarawak River at Kuching Waterfront. For many paddlers, the journey was full of firsts: a first international flight, a first international competition, and a first time traveling abroad with family and friends. Along the way we made memories, faced fears, and showed that life after cancer can hold adventure, courage, and possibility. The trip was already a victory in the lives we continue to inspire and the dreams we dare to pursue.',
+      'On the water we joined Premier Open DB12 and Premier Women DB12, and entered the Cancer category DB12 twice — Paddle to Inspire and Paddle for Hope.',
+      'From a dream to the podium. We brought home our very first medal, 3rd runner-up in the Cancer category, from our first international competition. We had not expected it. We believed in each other and gave our best. Our first medal, and not our last.',
+      'Malaysia, we came. Pink Dragons Philippines — together we rise, we paddle, we win.',
+      'Watch the video below.',
+    ],
+    images: [
+      '/images/news/sarawak-arrival-2026.jpg',
+      '/images/news/sarawak-medals-2026.jpg',
+    ],
+    facebookEmbeds: [
+      {
+        src: 'https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2F61575777634750%2Fvideos%2F983598407465018%2F&show_text=true&width=267&t=0',
+        width: 267,
+        height: 680,
+      },
+    ],
+  },
+  {
     id: '8',
     slug: 'recruiting-breast-cancer-survivors',
     title: 'We are recruiting breast cancer survivors',
@@ -128,9 +216,9 @@ export const newsArticles: NewsArticle[] = [
     location: 'Mandani Bay, Mandaue City',
     image: '/images/news/run-for-hope-registration.jpg',
     excerpt:
-      'Registration is open for Run for Hope on October 4, 2026 — 3K, 5K, and 10K options, with every kilometer supporting breast cancer patients and survivors.',
+      'Registration is open for Run for Hope on October 3, 2026 — 3K, 5K, and 10K options, with every kilometer supporting breast cancer patients and survivors.',
     body: [
-      'Run for Hope: Pink Dragons Philippines 10K Challenge is set for October 4, 2026 at Mandani Bay, Mandaue City — and the route preview is out.',
+      'Run for Hope: Pink Dragons Philippines 10K Challenge is set for October 3, 2026 at Mandani Bay, Mandaue City — and the route preview is out.',
       'Whether you’re joining the 10K race or the 3K/5K for cancer patients, survivors, and beginners, knowing the course helps you pace yourself and enjoy every step. Every kilometer supports breast cancer patients and survivors through Pink Dragons Philippines.',
       'Race kits include an event shirt, finisher’s medal, race bib, post-race meal, and hydration.',
       '🏅 Every registered participant will receive a finisher’s medal!',
@@ -177,6 +265,40 @@ export const newsArticles: NewsArticle[] = [
         src: 'https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fpermalink.php%3Fstory_fbid%3Dpfbid0nV1rVNAfWXVSGk5QfCuprEJM48G1cXWhbqT2grERvAj7r9Fvw2s7CpHC1gynf2Sxl%26id%3D61575777634750&show_text=true&width=500',
         width: 500,
         height: 755,
+      },
+    ],
+  },
+  {
+    id: '9',
+    slug: 'nustar-first-race-2026',
+    title: 'Our maiden dragon boat race',
+    category: 'Race',
+    date: '2026-09-22',
+    dateLabel: 'Sep 22, 2026',
+    location: 'NUSTAR Resort Cebu',
+    image: '/images/news/nustar-with-partners-2026.jpg',
+    excerpt:
+      'A momentous, exciting first. Pink Dragons and Kagay-an Golden Dragons raced together for the first time at the NUSTAR Dragon Boat Regatta.',
+    body: [
+      'Our maiden dragon boat race. One team. One race. One heart. One dragon boat.',
+      'Our first-ever NUSTAR Dragon Boat Regatta is now part of the Pink Dragons Philippines story. It was a momentous and exciting event, because this was the team’s first ever race. From our first strokes together to standing on the race line, we are grateful for every moment, every lesson, and every person who believed in us.',
+      'We raced September 18–20, 2026 at NUSTAR Resort Cebu in collaboration with Kagay-an Golden Dragons (KGD). It was a maiden race for both teams. Together we joined 24 & Under Open DB12, Senior A Open DB12, Premier Open DB22, Premier Mixed DB22, and Premier Women DB12.',
+      'To our Pink Dragons athletes, Coach Kris, families, friends, sponsors, partners, and supporters — thank you for being part of this journey. Your encouragement gives us strength to keep paddling forward.',
+      'Whatever the result, we are proud because we showed up, we raced with heart, and we shared this experience together. This is more than a race. This is about strength, hope, friendship, awareness, and celebrating life.',
+      'To everyone who welcomed and supported Pink Dragons Philippines at NUSTAR, Daghang Salamat! And to our Pink Dragons family: together we rise, we paddle, we win. SEA you on our next adventure!',
+      'Thank you to NUSTAR Resort, Cebu City Sports Commission, Bantay Dagat Cebu City, the Philippine Sports Commission, PADS Adaptive Dragonboat Racing Team, Atty. Villanueva, Madam Marcia Cristobal, the Philippine Dragon Boat Federation, the Department of Health Central Visayas Center for Health Development, the Department of Transportation, the Department of Tourism Central Visayas, ICanServe Foundation, Inc., ICanServe Foundation, Inc. Cebu Link, EastWest Bank, Asian Orthopedics - Spine & Joints Center, Women of Mandaue Against Breast Cancer (WOMB), and Kagay-an Golden Dragons.',
+      'See the original post below.',
+    ],
+    images: [
+      '/images/news/nustar-team-2026.jpg',
+      '/images/news/nustar-survivors-2026.jpg',
+      '/images/news/nustar-with-partners-2026.jpg',
+    ],
+    facebookEmbeds: [
+      {
+        src: 'https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fpermalink.php%3Fstory_fbid%3Dpfbid02xbYjGBdjPKXSTJS6XVfwX1cvtwm1WfHK8yNhC3TAUteB3Rq3JN4wwCcn8rwvXeEzl%26id%3D61575777634750&show_text=true&width=500',
+        width: 500,
+        height: 1100,
       },
     ],
   },

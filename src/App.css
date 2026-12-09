@@ -2158,12 +2158,9 @@
   width: 100%;
   height: auto;
   display: block;
+  grid-column: 1 / -1;
   object-fit: cover;
   background: var(--rose-mist);
-}
-
-.news-article-gallery img:first-child {
-  grid-column: 1 / -1;
 }
 
 .news-article-embed {
